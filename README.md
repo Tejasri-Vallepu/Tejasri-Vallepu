@@ -52,7 +52,7 @@
 
 <td width="35%" align="center" valign="middle">
 
-<img src="YOUR_PROFILE_IMAGE_URL" width="220" alt="Tejasri Vallepu"/>
+<img src="https://github.com/Tejasri-Vallepu/Tejasri-Vallepu/blob/main/Tejuu.png" width="220" alt="Tejasri Vallepu"/>
 
 </td>
 </tr>
