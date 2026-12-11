@@ -102,7 +102,7 @@ Secondary School Certificate (SSC)
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,cpp,mysql&theme=light" alt="Programming languages"/>
+<img src="https://skillicons.dev/icons?i=python,mysql&theme=light" alt="Programming languages"/>
 
 ### Data Science & Machine Learning
 
